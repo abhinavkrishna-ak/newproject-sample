@@ -1,31 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abhinav's Website</title>
+    <title>My Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, sans-serif;
+            background:#121212;
+            color:white;
+        }
+
+        header{
+            background:linear-gradient(90deg,#ff512f,#dd2476);
+            padding:30px;
+            text-align:center;
+        }
+
+        header h1{
+            font-size:40px;
+        }
+
+        .hero{
+            text-align:center;
+            padding:30px;
+        }
+
+        .hero img{
+            width:300px;
+            border-radius:20px;
+            box-shadow:0 0 15px cyan;
+        }
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:20px;
+            padding:30px;
+        }
+
+        .card{
+            background:#1f1f1f;
+            width:250px;
+            padding:20px;
+            border-radius:15px;
+            text-align:center;
+            box-shadow:0 0 10px #00ffff;
+        }
+
+        .card h3{
+            color:#00ffff;
+        }
+
+        footer{
+            background:black;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+    </style>
 </head>
 
 <body>
 
-    <header>
-        <h1>Welcome to My Website</h1>
-    </header>
+<header>
+    <h1>Abhinav Krishna</h1>
+    <p>Student | Web Developer | Learner</p>
+</header>
 
-    <main>
-        <p>This is my first HTML page.</p>
+<section class="hero">
+    <img src="https://picsum.photos/500/300" alt="Profile Image">
 
-        <h2>About Me</h2>
-        <p>I am learning HTML and web development.</p>
+    <h2>Welcome to My Portfolio</h2>
 
-        <a href="https://www.google.com">Visit Google</a>
-    </main>
+    <p>
+        I am learning HTML, CSS, JavaScript, Git and Web Development.
+    </p>
+</section>
 
-    <footer>
-        <p>&copy; 2026 Abhinav Krishna</p>
-    </footer>
+<section class="cards">
+
+    <div class="card">
+        <h3>HTML</h3>
+        <p>Creating web page structures.</p>
+    </div>
+
+    <div class="card">
+        <h3>CSS</h3>
+        <p>Designing attractive websites.</p>
+    </div>
+
+    <div class="card">
+        <h3>Git</h3>
+        <p>Managing project versions.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Abhinav Krishna</p>
+</footer>
 
 </body>
-
 </html>
